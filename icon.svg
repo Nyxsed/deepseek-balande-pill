@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Remaining balance">
+  <!-- Remaining balance: a coin holding one more reading. -->
+  <circle cx="18" cy="18" r="13.5" fill="none" stroke="#c3d2df" stroke-width="3"/>
+  <path d="M18 6.5A11.5 11.5 0 1 1 6.5 18" fill="none" stroke="#247bbf" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="18" cy="18" r="4" fill="#247bbf"/>
+</svg>

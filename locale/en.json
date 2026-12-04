@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Composer balance",
+    "description": "Adds the account's remaining topped-up balance to the statistics row under the chat composer, as one more reading after the Context meter. The amount is the Platform wallet the Settings account page reads, so it matches the Topped-up balance there; positive amounts are truncated to cents, positive sub-cent amounts show as <0.01, and granted (bonus) credit appears in the hover text. The reading refreshes with account changes, every five minutes while the page is visible, when the page becomes visible again, and when you click it. Without a signed-in account the row is unchanged."
+  }
+}
